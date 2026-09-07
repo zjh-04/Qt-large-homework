@@ -1,0 +1,28 @@
+# ---- Qt Creator 构建产物 ----
+build/
+build-*/
+debug/
+release/
+.qmake.stash
+
+# ---- Qt Creator 用户配置文件 ----
+*.pro.user
+*.pro.user.*
+
+# ---- 编译中间产物 ----
+Makefile
+Makefile.*
+*.o
+*.obj
+*.a
+*.lib
+
+# ---- 可执行文件 ----
+*.exe
+*.dll
+
+# ---- 系统/编辑器文件 ----
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
